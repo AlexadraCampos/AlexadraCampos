@@ -6,6 +6,7 @@
 <p align="left">
   👩‍💻 Experiência:<br>
   <strong>MIP Construtora</strong> (jul/2026 – atual): desenvolvimento de um BI de Leads (PHP, React e TypeScript), automação em Python com as APIs do GLPI e Microsoft Graph e sincronização de um portal SharePoint com um site responsivo.<br>
+  
   <strong>BeTruck</strong> (jan/2026 – jul/2026): Suporte Técnico N2, investigando bugs em frontend, backend, APIs e banco de dados.<br>
   <strong>Freelancer</strong> (set/2025 – nov/2025): desenvolvimento de sites com React, Django, Python e JavaScript.
 </p>
