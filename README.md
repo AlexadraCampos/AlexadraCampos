@@ -3,16 +3,7 @@
   Olá! Me chamo <strong>Alexandra Cordeiro Campos</strong>, e minha stack principal é <strong>React, Node.js, TypeScript, Python e SQL/PostgreSQL</strong>.<br>
   Concluí o Tecnólogo em Análise e Desenvolvimento de Sistemas e busco uma oportunidade como <strong>Desenvolvedora Full Stack Júnior</strong>.
 </p>
-<p align="left">
-  👩‍💻 Experiência:<br>
-  <strong>MIP Construtora</strong> (jul/2026 – atual): desenvolvimento de um BI de Leads (PHP, React e TypeScript), automação em Python com as APIs do GLPI e Microsoft Graph e sincronização de um portal SharePoint com um site responsivo.<br>
-  
-  <strong>BeTruck</strong> (jan/2026 – jul/2026): Suporte Técnico N2, investigando bugs em frontend, backend, APIs e banco de dados.<br>
-  <strong>Freelancer</strong> (set/2025 – nov/2025): desenvolvimento de sites com React, Django, Python e JavaScript.
-</p>
-<p align="left">
-  🚀 Projeto pessoal: <strong>BugLens</strong>, plataforma de análise e acompanhamento de bugs com React, TypeScript e Node.js.
-</p>
+
 <p align="left">
   🦄 Linguagens: <strong>JavaScript, PHP, TypeScript, Python, HTML5, CSS3, SQL</strong>
 </p>
